@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitchora | Kitchen Layout, Organisation and Small-Kitchen Ideas for Everyday Cooking</title>
+<meta name="description" content="Kitchora is an independent reading space about home kitchens: how to arrange work zones, organise a pantry, make a small kitchen feel bigger and keep everyday cleaning simple.">
+
+<!-- Google AdSense / Google Ads script: paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--teal:#1F4E5F;--teal2:#2D6A7F;--brass:#D9A441;--brass-d:#B98820;--marble:#F6F6F3;--white:#fff;--text:#24363D;--muted:#5E7078;--line:#DFE4E3;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.76;font-size:17.5px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--teal2)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.15;color:var(--teal)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:780px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--teal)}
+.brand span{font-family:'Young Serif',serif;font-size:1.7rem}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.94rem}
+nav a:hover{color:var(--teal)}
+.hero{background:var(--teal);color:#fff;padding:0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:560px}
+.hero-text{padding:74px 50px 74px 0;align-self:center}
+.hero h1{color:#fff;font-size:clamp(2.6rem,5vw,4.3rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p{color:#C9DBE1;font-size:1.13rem;max-width:520px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--brass);color:#1b2a30;text-decoration:none;padding:15px 30px;border-radius:50px;font-weight:600;transition:background .2s}
+.btn:hover{background:#ecb957}
+.hero-img{background:#7f9ba5 url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1300&q=80') center/cover no-repeat;border-radius:220px 0 0 0;min-height:400px}
+section{padding:82px 0}
+.tint{background:var(--marble)}
+.sec-head{max-width:700px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(2rem,3.4vw,2.7rem)}
+.intro p{margin-bottom:18px;color:var(--muted)}
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.zn{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative;overflow:hidden}
+.zn::after{content:"";position:absolute;right:-24px;top:-24px;width:90px;height:90px;border-radius:50%;background:var(--marble)}
+.zn b{position:relative;z-index:1;font-family:'Young Serif',serif;font-size:2.2rem;color:var(--brass);display:block;line-height:1;margin-bottom:10px}
+.zn h3{position:relative;z-index:1;font-size:1.35rem;margin-bottom:8px}
+.zn p{position:relative;z-index:1;font-size:.96rem;color:var(--muted);line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#9fb4bb}
+.pic img{width:100%;height:100%;min-height:430px;object-fit:cover}
+.split h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:16px}
+.split p{color:var(--muted);margin-bottom:16px}
+.tri{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.tri svg{width:100%;height:auto;display:block}
+.tri p{margin:10px 0 0;text-align:center;font-size:.92rem;color:var(--muted)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.96rem;vertical-align:top}
+th{background:var(--teal);color:#fff;font-weight:600}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--teal)}
+.steps{list-style:none;counter-reset:s;max-width:800px}
+.steps li{counter-increment:s;position:relative;padding:0 0 26px 64px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--brass);color:#1b2a30;font-family:'Young Serif',serif;display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.steps h3{font-size:1.25rem;margin-bottom:4px}
+.steps p{color:var(--muted)}
+.rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rh{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;border-top:5px solid var(--teal)}
+.rh:nth-child(2){border-top-color:var(--brass)}
+.rh:nth-child(3){border-top-color:#7FB5C5}
+.rh h3{font-size:1.5rem;margin-bottom:10px}
+.rh ul{list-style:none}
+.rh li{padding:5px 0 5px 24px;position:relative;color:var(--muted);font-size:.97rem}
+.rh li::before{content:"";position:absolute;left:2px;top:14px;width:11px;height:6px;border-left:3px solid var(--brass-d);border-bottom:3px solid var(--brass-d);transform:rotate(-45deg)}
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.safe div{padding:18px 0 18px 42px;border-bottom:1px solid var(--line);position:relative}
+.safe div::before{content:"";position:absolute;left:4px;top:29px;width:14px;height:7px;border-left:3px solid var(--teal2);border-bottom:3px solid var(--teal2);transform:rotate(-45deg)}
+.safe h3{font-size:1.2rem;margin-bottom:2px}
+.safe p{color:var(--muted);font-size:.96rem;margin:0}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#9fb4bb}
+.gal img{width:100%;height:270px;object-fit:cover}
+.gal figcaption{font-size:.92rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--teal)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--brass-d)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--marble);border:1px solid var(--line);border-left:5px solid var(--brass);border-radius:var(--r);padding:30px 34px}
+.disclaimer h3{font-size:1.45rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+footer{background:var(--teal);color:#A9C3CB;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:420px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.intro,.split{grid-template-columns:1fr;gap:30px}
+.hero-text{padding:54px 0 14px}
+.hero-img{border-radius:120px 120px 0 0;min-height:300px;margin:0 -28px}
+.split.flip .pic{order:0}
+.zones{grid-template-columns:1fr 1fr}
+.rhythm,.safe,.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:280px}
+section{padding:54px 0}
+}
+@media(max-width:560px){.zones{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Kitchora home">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1F4E5F"/><path d="M12 15h16v3a8 8 0 0 1-16 0zM10 15h20M16 12v3M24 12v3M20 26v4M15 31h10" fill="none" stroke="#D9A441" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Kitchora</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#zones">Work zones</a></li>
+        <li><a href="#pantry">Pantry</a></li>
+        <li><a href="#clean">Cleaning</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>A kitchen that works as hard <em>as you do</em>.</h1>
+      <p>Kitchora is an independent reading space about home kitchens. We explain how to arrange work zones, organise a pantry, make a small kitchen feel bigger and keep everyday cleaning simple.</p>
+      <a class="btn" href="#about">Start reading</a>
+    </div>
+    <div class="hero-img" role="img" aria-label="Bright, tidy home kitchen"></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap intro">
+    <h2>Why Kitchora exists</h2>
+    <div>
+      <p>The kitchen is the busiest room in many homes. It is where meals are made, homework is done and conversations happen, yet it is often arranged by accident: whatever fit where it was put on the day we moved in.</p>
+      <p>Kitchora was created to make kitchens easier to use. Each article explains one practical idea in plain language, such as how to keep the things you use most within reach, how to make the most of a few square metres or how to keep clutter from creeping back.</p>
+      <p>We do not sell furniture, appliances or renovation services, and we do not offer professional design or safety advice. We share general ideas that you can adapt to your own space, budget and habits.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="zones" class="tint" style="padding-top:56px">
+  <div class="wrap">
+    <div class="sec-head"><h2>Four work zones every kitchen has</h2><p>Think of your kitchen as four small areas. Keeping what you need inside each zone saves steps and time.</p></div>
+    <div class="zones">
+      <div class="zn"><b>01</b><h3>Prep</h3><p>A clear stretch of counter with chopping boards, knives and mixing bowls close by.</p></div>
+      <div class="zn"><b>02</b><h3>Cook</h3><p>Pots, pans, oils, spices and utensils kept near the hob so you rarely cross the room.</p></div>
+      <div class="zn"><b>03</b><h3>Clean</h3><p>Washing-up supplies, cloths and bin near the sink, with a place for drying dishes.</p></div>
+      <div class="zn"><b>04</b><h3>Store</h3><p>Fridge, freezer and pantry foods organised so you can see what you have at a glance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="tri">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Kitchen work triangle linking the sink, the hob and the fridge">
+        <rect width="520" height="380" rx="10" fill="#F6F6F3"/>
+        <path d="M110 80L410 80L260 310Z" fill="none" stroke="#D9A441" stroke-width="5" stroke-dasharray="12 8" stroke-linejoin="round"/>
+        <g font-family="Figtree,sans-serif" font-size="16" font-weight="600" text-anchor="middle" fill="#fff">
+          <rect x="60" y="48" width="100" height="64" rx="12" fill="#1F4E5F"/><text x="110" y="87">Sink</text>
+          <rect x="360" y="48" width="100" height="64" rx="12" fill="#1F4E5F"/><text x="410" y="87">Hob</text>
+          <rect x="210" y="278" width="100" height="64" rx="12" fill="#1F4E5F"/><text x="260" y="317">Fridge</text>
+        </g>
+      </svg>
+      <p>The classic “work triangle” links the three places you move between most.</p>
+    </div>
+    <div>
+      <h2>The work triangle, explained</h2>
+      <p>Kitchen designers often describe a “work triangle” between the sink, the hob and the fridge. These are the three places you travel between most when cooking. When the paths between them are short and clear, cooking feels smoother.</p>
+      <p>You do not need a perfect shape. What matters is that nothing blocks the way, that there is counter space between the points and that no one has to walk through the cooking area to reach the fridge.</p>
+      <p>If your kitchen is narrow or small, look for the same idea in a simpler form: keep the most used items between those three points and move everything else out of the main path.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap split flip">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=80" alt="Compact kitchen with shelves and tidy counters" loading="lazy"></div>
+    <div>
+      <h2>Small kitchen, big ideas</h2>
+      <p>A small kitchen does not have to feel cramped. A few habits can make a surprising difference to how much space you seem to have.</p>
+      <ul style="list-style:none">
+        <li style="padding:6px 0 6px 28px;position:relative;color:var(--muted)"><b style="position:absolute;left:0;color:var(--brass-d)">&bull;</b>Use wall space with shelves, hooks or a magnetic strip for frequently used tools</li>
+        <li style="padding:6px 0 6px 28px;position:relative;color:var(--muted)"><b style="position:absolute;left:0;color:var(--brass-d)">&bull;</b>Keep only what you use weekly on the counter, and store the rest</li>
+        <li style="padding:6px 0 6px 28px;position:relative;color:var(--muted)"><b style="position:absolute;left:0;color:var(--brass-d)">&bull;</b>Choose stackable containers and nesting bowls that fit together</li>
+        <li style="padding:6px 0 6px 28px;position:relative;color:var(--muted)"><b style="position:absolute;left:0;color:var(--brass-d)">&bull;</b>Use light colours and good lighting so the room feels open</li>
+        <li style="padding:6px 0 6px 28px;position:relative;color:var(--muted)"><b style="position:absolute;left:0;color:var(--brass-d)">&bull;</b>Clear the sink and counter daily so the space stays usable</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="pantry">
+  <div class="wrap">
+    <div class="sec-head"><h2>Organising a pantry in four steps</h2><p>An afternoon of sorting can save time every day afterwards.</p></div>
+    <ol class="steps">
+      <li><h3>Take everything out</h3><p>Empty a shelf at a time, wipe it down and check dates. Set aside anything past its date or that you will not use.</p></li>
+      <li><h3>Group like with like</h3><p>Keep grains, tins, baking items, snacks and spices in their own sections so you always know where to look.</p></li>
+      <li><h3>Choose clear, labelled containers</h3><p>Airtight containers keep dry foods fresh and show what is left. Label them with the contents and date.</p></li>
+      <li><h3>Put the oldest in front</h3><p>When you restock, place new items behind older ones so nothing gets forgotten.</p></li>
+    </ol>
+    <div class="tbl-wrap" style="margin-top:20px">
+      <table>
+        <thead><tr><th>Shelf position</th><th>Good for</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Eye level</td><td>Everyday items such as grains, oils and snacks</td><td>Easy to see and reach</td></tr>
+          <tr><td>Low shelves</td><td>Heavy items, large pots and bulk packs</td><td>Safer to lift from low down</td></tr>
+          <tr><td>High shelves</td><td>Rarely used items and serving dishes</td><td>Keeps prime space free</td></tr>
+          <tr><td>Door or wall</td><td>Spices, tools and small jars</td><td>Uses space that is otherwise wasted</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="clean" class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>A simple cleaning rhythm</h2><p>Little and often beats a huge clean-up. Adjust to your household.</p></div>
+    <div class="rhythm">
+      <div class="rh"><h3>Daily</h3><ul><li>Wash or load dishes</li><li>Wipe counters and the hob</li><li>Empty the sink strainer</li><li>Take out food waste</li></ul></div>
+      <div class="rh"><h3>Weekly</h3><ul><li>Clear out old food from the fridge</li><li>Wipe cupboard handles and switches</li><li>Clean the sink and taps</li><li>Sweep and mop the floor</li></ul></div>
+      <div class="rh"><h3>Monthly</h3><ul><li>Wipe inside the fridge and shelves</li><li>Clean the extractor filter as advised</li><li>Check and tidy the pantry</li><li>Wash bins and cloths thoroughly</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Kitchen safety basics</h2><p>General reminders. Always follow the manufacturer's instructions for your appliances.</p></div>
+    <div class="safe">
+      <div><h3>Turn pan handles inward</h3><p>It keeps them away from accidental knocks and from curious children.</p></div>
+      <div><h3>Keep knives sharp and stored safely</h3><p>A sharp knife is easier to control. Store it in a block, on a magnetic strip or in a drawer organiser.</p></div>
+      <div><h3>Ventilate while cooking</h3><p>Use an extractor fan or open a window to keep air fresh and reduce steam and smoke.</p></div>
+      <div><h3>Never leave cooking unattended</h3><p>Hot oil and open flames need your attention, so stay nearby while they are in use.</p></div>
+      <div><h3>Keep towels away from heat</h3><p>Cloths and paper close to the hob can catch fire, so store them at a safe distance.</p></div>
+      <div><h3>Know your emergency numbers</h3><p>Keep local emergency numbers handy and ask your fire service about safety equipment for your home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Kitchens we admire</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80" alt="Modern kitchen with light cabinets" loading="lazy"></div><figcaption>Clear counters make space feel generous.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1556911261-6bd341186b2f?auto=format&fit=crop&w=700&q=80" alt="Kitchen island with stools" loading="lazy"></div><figcaption>An island can anchor a busy kitchen.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=700&q=80" alt="Jars neatly arranged on a pantry shelf" loading="lazy"></div><figcaption>Matching jars make a pantry easy to read.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Common questions</h2></div>
+    <details><summary>Does Kitchora sell kitchen products or design services?</summary><p>No. Kitchora is an informational website. We do not sell furniture, appliances, storage products or renovation services, and we do not provide professional design or safety advice.</p></details>
+    <details><summary>Where should I begin if my kitchen feels chaotic?</summary><p>Start with one drawer or shelf. Remove everything, keep what you use, and put things back by zone. Small wins build momentum.</p></details>
+    <details><summary>How can I make my kitchen feel bigger without renovating?</summary><p>Clear the counters, use wall storage, add brighter lighting and keep colours light. Removing items you rarely use also helps.</p></details>
+    <details><summary>How often should I deep clean the kitchen?</summary><p>Many people do a tidy daily, a fuller clean weekly and a deeper clean monthly. Choose a rhythm that suits your household.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Disclaimer</h3>
+      <p>The content on Kitchora is provided for general informational and educational purposes only. It is not professional interior design, building, electrical, gas, fire-safety or food-safety advice, and it should not replace the guidance of qualified professionals or appliance manufacturers.</p>
+      <p>Homes and local regulations differ. Before making changes that involve plumbing, electrics, gas or structure, consult a qualified professional, and always follow the manufacturer's instructions. Images are used for illustration only and do not represent or endorse any specific product, brand or service.</p>
+      <p>Kitchora does not sell products or services and makes no guarantees about results from applying the ideas shared here. Any decision you make is your own responsibility. Third-party advertising may appear on this site, and we are not responsible for the content of external advertisers.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Kitchora home">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M12 15h16v3a8 8 0 0 1-16 0zM10 15h20M16 12v3M24 12v3M20 26v4M15 31h10" fill="none" stroke="#1F4E5F" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Kitchora</span>
+        </a>
+        <p>An independent reading space about home kitchens, work zones, pantries and everyday cleaning.</p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Kitchora. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
